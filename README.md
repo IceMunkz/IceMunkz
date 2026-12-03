@@ -13,6 +13,6 @@ I build and run hosting, Discord tools and websites for gaming communities, most
 
 - **[leantune](https://github.com/IceMunkz/leantune)**: a free Windows 10/11 optimizer for gamers. One click for more FPS and less stutter, and it backs up your settings first so every change can be undone. No ads, account or tracking. [Website](https://icemunkz.github.io/leantune/)
 
-**This week:** working on a co-op mod for Red Dead Redemption 2.
+**This week:** working on helping a co-op mod for Red Dead Redemption 2.
 
 **Tools I use:** TypeScript · Node.js · Astro · React · Rust · Python · C# · Docker · Linux
